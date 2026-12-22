@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+output/
+# Full store data stays on this computer. Only data/sample.csv is shared.
+data/freshco_raw.csv
+data/freshco_checked.csv
